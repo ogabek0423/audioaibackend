@@ -1,0 +1,9 @@
+Django==5.1.5
+djangorestframework==3.15.2
+django-cors-headers==4.7.0
+torch==2.2.0+cpu
+torchaudio==2.2.0+cpu
+deepfilternet==0.5.6
+soundfile==0.13.1
+numpy==2.2.3
+#gunicorn==23.0.0   # production uchun
